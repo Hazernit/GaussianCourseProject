@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="GaussianCourseProject/GaussianCourseProject.csproj" Id="f99250d1-4ca4-42cb-9df6-0aa23e3c7910">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
